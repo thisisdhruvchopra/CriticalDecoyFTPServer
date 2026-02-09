@@ -1,0 +1,11 @@
+PROJECT NORTHSTAR - RESEARCH ABSTRACT (Internal Draft)
+
+Title: Scalable Inference Over Distributed Atmospheric Models
+
+Abstract:
+This draft outlines a distributed analytics pipeline for multi-source
+atmospheric datasets. The focus is on efficient preprocessing, adaptive
+scheduling, and fault tolerance in mixed compute environments.
+
+Status: Draft v0.6
+Owner: Data Analytics Group

@@ -1,0 +1,15 @@
+MEMORANDUM OF UNDERSTANDING (MoU)
+
+Parties:
+- NorthStar Research Institute (NSRI)
+- Sentinel Dynamics Lab (SDL)
+
+Scope:
+- Joint research on distributed analytics for environmental modeling.
+- Shared access to non-sensitive datasets and simulation outputs.
+
+Term:
+- Effective: 2025-04-01
+- Review: 2026-04-01
+
+Note: This document is provided for internal coordination and is not a contract.

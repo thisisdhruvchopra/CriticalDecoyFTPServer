@@ -1,0 +1,5 @@
+TRANSFER NOTES - FEB 2026
+
+- Audit copy created for compliance review.
+- Files retained per policy INFRA-RET-36M.
+- Do not move restricted files to public shares.

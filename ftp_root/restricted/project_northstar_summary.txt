@@ -1,0 +1,10 @@
+PROJECT NORTHSTAR - INTERNAL SUMMARY
+
+Overview:
+- Regional data ingestion for Subnet B research cluster
+- Batch processing windows: 02:00-05:00 UTC
+- Storage tiers: hot (7 days), warm (30 days), archive (180 days)
+
+Notes:
+- This summary excludes sensitive datasets.
+- For full documentation, consult the internal wiki.
